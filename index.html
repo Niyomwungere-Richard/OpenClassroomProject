@@ -1,19 +1,432 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>Mon Etude sur git et GitHub</title>
-<meta charset="utif-8" >
-<link rel="stylesheet" href="style.css"
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Modern Solution SMS+257 | Construction • Design • Décoration • Forage</title>
+    <meta name="description" content="Smart Modern Solution vous accompagne dans la réalisation de projets durables : construction, design architectural, décoration et forage au Burundi.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23FDBF2D' width='100' height='100'/><text y='.9em' x='50%' text-anchor='middle' font-size='60' font-weight='bold' fill='%23000'>SMS</text></svg>">
 </head>
 <body>
-<h1>Mon super titre</h1>
-<p>paragraphe pour teste mon etude sur git et GitHub</p>
-<h2>J'ai etudier 2 commande de base</h2>
-<p>lea commandes suivant:<br>
-<ul>
-	<li>git add </li>: permet d'indexer les fichier et retrouver les modification <br>
-	<li>git commit</li> :permet de specifier avec le message ce que tu as modifier dans le fichier <br>
-	<li>git push orgin main <li> :pour pousser le repertoir local en repertoire distant <b>
-</ul>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-wrapper">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+                            <defs><linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#FDBF2D"/><stop offset="100%" style="stop-color:#FFE066"/></linearGradient></defs>
+                            <polygon points="10,45 35,20 45,20 20,45" fill="url(#logoGradient)"/>
+                            <polygon points="40,45 65,20 75,20 50,45" fill="url(#logoGradient)"/>
+                            <polygon points="70,45 95,20 105,20 80,45" fill="url(#logoGradient)"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">Smart Modern Solution</span>
+                </div>
+            </div>
+            <nav class="nav" id="nav">
+                <ul class="nav-menu">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#apropos" class="nav-link">À propos</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#realisations" class="nav-link">Réalisations</a></li>
+                    <li><a href="#plans" class="nav-link">Plans</a></li>
+                    <li><a href="#forage" class="nav-link">Forage</a></li>
+                    <li><a href="#decoration" class="nav-link">Décoration</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#devis" class="btn btn-primary">DEMANDER UN DEVIS</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-label"><span>CONSTRUCTION</span><span class="separator">•</span><span>DESIGN</span><span class="separator">•</span><span>DÉCORATION</span><span class="separator">•</span><span>FORAGE</span></div>
+            <h1 class="hero-title">Nous construisons vos <span class="highlight">idées</span>.<br>Nous donnons vie à vos <span class="highlight">espaces</span>.</h1>
+            <p class="hero-text">De la conception architecturale à la construction, de la décoration au forage, Smart Modern Solution vous accompagne dans la réalisation de projets durables, modernes et adaptés à vos besoins.</p>
+            <div class="hero-buttons">
+                <a href="#devis" class="btn btn-primary btn-lg">DEMANDER UN DEVIS</a>
+                <a href="#realisations" class="btn btn-outline btn-lg">DÉCOUVRIR NOS RÉALISATIONS</a>
+            </div>
+        </div>
+        <div class="stats-bar">
+            <div class="container stats-container">
+                <div class="stat-item"><span class="stat-number" data-target="50">0</span>+<span class="stat-label">Projets réalisés</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-number" data-target="10">0</span>+<span class="stat-label">Années d'expérience</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-number" data-target="100">0</span>%<span class="stat-label">Clients satisfaits</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-number" data-target="15">0</span>+<span class="stat-label">Forages réalisés</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="apropos">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?w=800&h=1000&fit=crop" alt="Projet architectural moderne">
+                <div class="about-badge"><span class="badge-number">10+</span><span class="badge-text">Années d'excellence</span></div>
+            </div>
+            <div class="about-content">
+                <span class="section-label">À PROPOS DE NOUS</span>
+                <h2 class="section-title">Construire. Concevoir. Transformer.</h2>
+                <p class="about-text">Smart Modern Solution est une entreprise leader dans le domaine de la construction, du design architectural, de la décoration et des solutions de forage.</p>
+                <p class="about-text">Nous croyons en une approche personnalisée où chaque projet est unique. Notre équipe d'experts vous accompagne de la première esquisse jusqu'à la livraison finale.</p>
+                <div class="about-stats">
+                    <div class="about-stat"><strong>50+</strong><span>Projets livrés</span></div>
+                    <div class="about-stat"><strong>100%</strong><span>Clients satisfaits</span></div>
+                    <div class="about-stat"><strong>15+</strong><span>Forages réussis</span></div>
+                </div>
+                <a href="#services" class="btn btn-primary">En savoir plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <span class="section-label center">NOS DOMAINES D'EXPERTISE</span>
+            <h2 class="section-title center">Des solutions pensées pour vos projets.</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <div class="service-icon"><i class="fas fa-building"></i></div>
+                    <h3 class="service-title">Construction</h3>
+                    <p class="service-description">Maisons individuelles, villas de standing, bâtiments résidentiels et commerciaux.</p>
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=400&h=300&fit=crop" alt="Construction" class="service-image">
+                    <a href="#construction" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+                    <h3 class="service-title">Design & Architecture</h3>
+                    <p class="service-description">Plans architecturaux, modélisation 2D/3D, études de faisabilité.</p>
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=400&h=300&fit=crop" alt="Design" class="service-image">
+                    <a href="#plans" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <div class="service-icon"><i class="fas fa-couch"></i></div>
+                    <h3 class="service-title">Décoration</h3>
+                    <p class="service-description">Aménagement intérieur et extérieur, choix des matériaux, mobilier, éclairage.</p>
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400&h=300&fit=crop" alt="Décoration" class="service-image">
+                    <a href="#decoration" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <div class="service-icon"><i class="fas fa-tint"></i></div>
+                    <h3 class="service-title">Forage</h3>
+                    <p class="service-description">Études hydrogéologiques, réalisation de forages, installation de pompes.</p>
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop" alt="Forage" class="service-image">
+                    <a href="#forage" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="realisations">
+        <div class="container">
+            <span class="section-label center">NOTRE PORTFOLIO</span>
+            <h2 class="section-title center">Des projets qui parlent pour nous.</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item large">
+                    <img src="https://images.unsplash.com/photo-1600596542815-e32c8ec049db?w=800&h=600&fit=crop" alt="Villa moderne">
+                    <div class="portfolio-overlay"><div class="portfolio-info"><span class="portfolio-type">Villa</span><h3 class="portfolio-title">Résidence Les Palmiers</h3><p class="portfolio-location"><i class="fas fa-map-marker-alt"></i> Bujumbura</p><a href="#" class="portfolio-link">Voir le projet <i class="fas fa-arrow-right"></i></a></div></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Maison familiale">
+                    <div class="portfolio-overlay"><div class="portfolio-info"><span class="portfolio-type">Maison</span><h3 class="portfolio-title">Villa Familiale</h3><p class="portfolio-location"><i class="fas fa-map-marker-alt"></i> Gitega</p><a href="#" class="portfolio-link">Voir le projet <i class="fas fa-arrow-right"></i></a></div></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Immeuble">
+                    <div class="portfolio-overlay"><div class="portfolio-info"><span class="portfolio-type">Commercial</span><h3 class="portfolio-title">Immeuble Mixte</h3><p class="portfolio-location"><i class="fas fa-map-marker-alt"></i> Bujumbura</p><a href="#" class="portfolio-link">Voir le projet <i class="fas fa-arrow-right"></i></a></div></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&h=400&fit=crop" alt="Intérieur">
+                    <div class="portfolio-overlay"><div class="portfolio-info"><span class="portfolio-type">Intérieur</span><h3 class="portfolio-title">Salon Contemporain</h3><p class="portfolio-location"><i class="fas fa-map-marker-alt"></i> Résidence Privée</p><a href="#" class="portfolio-link">Voir le projet <i class="fas fa-arrow-right"></i></a></div></div>
+                </div>
+                <div class="portfolio-item wide">
+                    <img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?w=800&h=400&fit=crop" alt="Décoration">
+                    <div class="portfolio-overlay"><div class="portfolio-info"><span class="portfolio-type">Décoration</span><h3 class="portfolio-title">Suite Présidentielle</h3><p class="portfolio-location"><i class="fas fa-map-marker-alt"></i> Hôtel Central</p><a href="#" class="portfolio-link">Voir le projet <i class="fas fa-arrow-right"></i></a></div></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?w=600&h=400&fit=crop" alt="Forage">
+                    <div class="portfolio-overlay"><div class="portfolio-info"><span class="portfolio-type">Forage</span><h3 class="portfolio-title">Forage Communautaire</h3><p class="portfolio-location"><i class="fas fa-map-marker-alt"></i> Kayanza</p><a href="#" class="portfolio-link">Voir le projet <i class="fas fa-arrow-right"></i></a></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Construction Section -->
+    <section class="construction" id="construction">
+        <div class="construction-bg"></div>
+        <div class="container construction-content">
+            <span class="section-label">NOTRE EXPERTISE CONSTRUCTION</span>
+            <h2 class="section-title">De la première pierre à la dernière finition.</h2>
+            <p class="construction-text">Nous maîtrisons toutes les étapes de la construction.</p>
+            <div class="construction-steps">
+                <div class="step"><div class="step-icon"><i class="fas fa-search"></i></div><h4>Étude</h4></div>
+                <div class="step-line"></div>
+                <div class="step"><div class="step-icon"><i class="fas fa-clipboard-list"></i></div><h4>Préparation</h4></div>
+                <div class="step-line"></div>
+                <div class="step"><div class="step-icon"><i class="fas fa-hard-hat"></i></div><h4>Fondations</h4></div>
+                <div class="step-line"></div>
+                <div class="step"><div class="step-icon"><i class="fas fa-building"></i></div><h4>Construction</h4></div>
+                <div class="step-line"></div>
+                <div class="step"><div class="step-icon"><i class="fas fa-tools"></i></div><h4>Installations</h4></div>
+                <div class="step-line"></div>
+                <div class="step"><div class="step-icon"><i class="fas fa-paint-roller"></i></div><h4>Finitions</h4></div>
+                <div class="step-line"></div>
+                <div class="step"><div class="step-icon"><i class="fas fa-key"></i></div><h4>Livraison</h4></div>
+            </div>
+            <a href="#devis" class="btn btn-primary btn-lg">PARLER DE MON PROJET</a>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="plans" id="plans">
+        <div class="container">
+            <span class="section-label center">ARCHITECTURE & PLANS</span>
+            <h2 class="section-title center">Votre maison commence par une bonne conception.</h2>
+            <div class="plans-content">
+                <div class="plans-images">
+                    <div class="plan-image-main"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&h=600&fit=crop" alt="Plan architectural"></div>
+                    <div class="plan-image-secondary"><img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop" alt="Modélisation 3D"></div>
+                </div>
+                <div class="plans-info">
+                    <h3>Nos types de plans disponibles</h3>
+                    <div class="plan-types">
+                        <div class="plan-type"><span class="plan-badge">F2</span><span>Appartement 2 pièces</span></div>
+                        <div class="plan-type"><span class="plan-badge">F3</span><span>Appartement 3 pièces</span></div>
+                        <div class="plan-type"><span class="plan-badge">F4</span><span>Appartement 4 pièces</span></div>
+                        <div class="plan-type"><span class="plan-badge">F5</span><span>Appartement 5 pièces</span></div>
+                        <div class="plan-type"><span class="plan-badge">VILLA</span><span>Villa contemporaine</span></div>
+                        <div class="plan-type"><span class="plan-badge">MODERNE</span><span>Maison moderne</span></div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">VOIR LES PLANS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decoration Section -->
+    <section class="decoration" id="decoration">
+        <div class="container">
+            <span class="section-label center">AMÉNAGEMENT & DÉCORATION</span>
+            <h2 class="section-title center">Des espaces qui vous ressemblent.</h2>
+            <div class="decoration-grid">
+                <div class="deco-item"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&h=400&fit=crop" alt="Salon"><div class="deco-overlay"><h4>Salon</h4><p>Aménagement contemporain</p></div></div>
+                <div class="deco-item"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=600&h=400&fit=crop" alt="Cuisine"><div class="deco-overlay"><h4>Cuisine</h4><p>Design fonctionnel</p></div></div>
+                <div class="deco-item"><img src="https://images.unsplash.com/photo-1616594039964-40891a909d99?w=600&h=400&fit=crop" alt="Chambre"><div class="deco-overlay"><h4>Chambre</h4><p>Ambiance relaxante</p></div></div>
+                <div class="deco-item"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop" alt="Bureau"><div class="deco-overlay"><h4>Bureau</h4><p>Espace optimisé</p></div></div>
+            </div>
+            <div class="decoration-services">
+                <div class="deco-service"><i class="fas fa-palette"></i><h4>Choix des couleurs</h4></div>
+                <div class="deco-service"><i class="fas fa-couch"></i><h4>Mobilier</h4></div>
+                <div class="deco-service"><i class="fas fa-lightbulb"></i><h4>Éclairage</h4></div>
+                <div class="deco-service"><i class="fas fa-layer-group"></i><h4>Finitions</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forage Section -->
+    <section class="forage" id="forage">
+        <div class="container">
+            <div class="forage-container">
+                <div class="forage-content">
+                    <span class="section-label">SOLUTIONS HYDRAULIQUES</span>
+                    <h2 class="section-title">L'eau, une ressource essentielle.</h2>
+                    <p class="forage-text">Smart Modern Solution réalise des solutions de forage adaptées aux particuliers, entreprises et projets communautaires.</p>
+                    <div class="forage-process">
+                        <div class="forage-step"><div class="forage-step-number">01</div><h4>Étude</h4></div>
+                        <div class="forage-step"><div class="forage-step-number">02</div><h4>Préparation</h4></div>
+                        <div class="forage-step"><div class="forage-step-number">03</div><h4>Forage</h4></div>
+                        <div class="forage-step"><div class="forage-step-number">04</div><h4>Installation</h4></div>
+                        <div class="forage-step"><div class="forage-step-number">05</div><h4>Test</h4></div>
+                        <div class="forage-step"><div class="forage-step-number">06</div><h4>Mise en service</h4></div>
+                    </div>
+                    <a href="#devis" class="btn btn-primary btn-lg">DEMANDER UN DEVIS FORAGE</a>
+                </div>
+                <div class="forage-image"><img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?w=800&h=1000&fit=crop" alt="Forage"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <span class="section-label center">NOTRE MÉTHODOLOGIE</span>
+            <h2 class="section-title center">Un processus clair et transparent</h2>
+            <div class="process-timeline">
+                <div class="process-item"><div class="process-marker">01</div><h4>Consultation</h4></div>
+                <div class="process-line"></div>
+                <div class="process-item"><div class="process-marker">02</div><h4>Étude</h4></div>
+                <div class="process-line"></div>
+                <div class="process-item"><div class="process-marker">03</div><h4>Conception</h4></div>
+                <div class="process-line"></div>
+                <div class="process-item"><div class="process-marker">04</div><h4>Estimation</h4></div>
+                <div class="process-line"></div>
+                <div class="process-item"><div class="process-marker">05</div><h4>Réalisation</h4></div>
+                <div class="process-line"></div>
+                <div class="process-item"><div class="process-marker">06</div><h4>Livraison</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <span class="section-label center">NOS ENGAGEMENTS</span>
+            <h2 class="section-title center">Pourquoi faire confiance à Smart Modern Solution ?</h2>
+            <div class="features-grid">
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-medal"></i></div><h3>Expertise</h3><p>Plus de 10 ans d'expérience</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-check-circle"></i></div><h3>Qualité</h3><p>Matériaux certifiés</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-lightbulb"></i></div><h3>Créativité</h3><p>Solutions innovantes</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-file-contract"></i></div><h3>Transparence</h3><p>Devis détaillés</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-clock"></i></div><h3>Respect des délais</h3><p>Planning tenu</p></div>
+                <div class="feature-card"><div class="feature-icon"><i class="fas fa-users"></i></div><h3>Accompagnement</h3><p>Support personnalisé</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <span class="section-label center">TÉMOIGNAGES</span>
+            <h2 class="section-title center">Ce que disent nos clients</h2>
+            <div class="testimonial-card">
+                <div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-text">"Smart Modern Solution a transformé notre vision en réalité. Leur professionnalisme et leur attention aux détails ont dépassé nos attentes."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar"><i class="fas fa-user"></i></div>
+                    <div class="author-info"><h4>Jean-Pierre N.</h4><span>Propriétaire - Villa Bujumbura</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final Section -->
+    <section class="cta-final">
+        <div class="cta-bg"></div>
+        <div class="container cta-content">
+            <h2 class="cta-title">Vous avez un projet ? Construisons-le ensemble.</h2>
+            <p class="cta-text">Parlons de votre idée et transformons-la en un projet concret avec Smart Modern Solution.</p>
+            <div class="cta-buttons">
+                <a href="#devis" class="btn btn-primary btn-lg">DEMANDER UN DEVIS</a>
+                <a href="https://wa.me/25712345678" class="btn btn-whatsapp btn-lg"><i class="fab fa-whatsapp"></i> CONTACTER SUR WHATSAPP</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Devis Form Section -->
+    <section class="devis" id="devis">
+        <div class="container">
+            <div class="devis-container">
+                <div class="devis-header">
+                    <span class="section-label">CONTACTEZ-NOUS</span>
+                    <h2 class="section-title">Demandez votre devis gratuit</h2>
+                    <p>Remplissez ce formulaire et notre équipe vous contactera sous 24h.</p>
+                </div>
+                <form class="devis-form" id="devisForm">
+                    <div class="form-row">
+                        <div class="form-group"><label for="nom">Nom complet *</label><input type="text" id="nom" name="nom" required placeholder="Votre nom"></div>
+                        <div class="form-group"><label for="telephone">Téléphone *</label><input type="tel" id="telephone" name="telephone" required placeholder="+257 XX XX XX XX"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="whatsapp">WhatsApp</label><input type="tel" id="whatsapp" name="whatsapp" placeholder="+257 XX XX XX XX"></div>
+                        <div class="form-group"><label for="email">Email *</label><input type="email" id="email" name="email" required placeholder="votre@email.com"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="type-projet">Type de projet *</label>
+                        <select id="type-projet" name="type-projet" required>
+                            <option value="">Sélectionnez un type de projet</option>
+                            <option value="construction">Construction</option>
+                            <option value="design">Design & Architecture</option>
+                            <option value="decoration">Décoration</option>
+                            <option value="forage">Forage</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="localisation">Localisation</label><input type="text" id="localisation" name="localisation" placeholder="Ville, quartier"></div>
+                        <div class="form-group"><label for="surface">Surface (m²)</label><input type="number" id="surface" name="surface" placeholder="Ex: 150"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="budget">Budget approximatif</label><input type="text" id="budget" name="budget" placeholder="Ex: 50 000 000 BIF"></div>
+                        <div class="form-group"><label for="date">Date souhaitée</label><input type="date" id="date" name="date"></div>
+                    </div>
+                    <div class="form-group"><label for="description">Description du projet</label><textarea id="description" name="description" rows="5" placeholder="Décrivez votre projet en détail..."></textarea></div>
+                    <div class="form-group"><label for="fichiers">Joindre des fichiers (photos, plans, documents)</label><input type="file" id="fichiers" name="fichiers" multiple accept=".jpg,.jpeg,.png,.pdf,.dwg,.dxf"><small>Formats acceptés: JPG, PNG, PDF, DWG, DXF</small></div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">ENVOYER MA DEMANDE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-wrapper">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+                                <defs><linearGradient id="logoGradientFooter" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#FDBF2D"/><stop offset="100%" style="stop-color:#FFE066"/></linearGradient></defs>
+                                <polygon points="10,45 35,20 45,20 20,45" fill="url(#logoGradientFooter)"/>
+                                <polygon points="40,45 65,20 75,20 50,45" fill="url(#logoGradientFooter)"/>
+                                <polygon points="70,45 95,20 105,20 80,45" fill="url(#logoGradientFooter)"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Smart Modern Solution</span>
+                    </div>
+                    <p class="footer-baseline">Construire avec vision. Concevoir avec précision.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Entreprise</h4>
+                    <ul><li><a href="#apropos">À propos</a></li><li><a href="#services">Services</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul><li><a href="#construction">Construction</a></li><li><a href="#plans">Design & Architecture</a></li><li><a href="#decoration">Décoration</a></li><li><a href="#forage">Forage</a></li></ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +257 XX XX XX XX</li>
+                        <li><i class="fab fa-whatsapp"></i> +257 XX XX XX XX</li>
+                        <li><i class="fas fa-envelope"></i> contact@sms257.bi</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Bujumbura, Burundi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Smart Modern Solution SMS+257. Tous droits réservés.</p></div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/25712345678" class="whatsapp-float" target="_blank" aria-label="Contactez-nous sur WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="script.js"></script>
 </body>
 </html>
